@@ -1,0 +1,46 @@
+import type { BankAccount } from '../types/banking';
+
+export const INITIAL_ACCOUNTS: BankAccount[] = [
+  {
+    id: 'acc-chequing',
+    name: 'Everyday Chequing',
+    maskedNumber: '•• 4821',
+    last4: '4821',
+    type: 'chequing',
+    isDeposit: true,
+    balanceCents: 832050,
+    subtitle: 'Available balance',
+  },
+  {
+    id: 'acc-savings',
+    name: 'High-Interest Savings',
+    maskedNumber: '•• 7290',
+    last4: '7290',
+    type: 'savings',
+    isDeposit: true,
+    balanceCents: 1428025,
+    subtitle: '2.75% APY · Savings',
+    apyLabel: '2.75% APY',
+  },
+  {
+    id: 'acc-business',
+    name: 'Business Chequing',
+    maskedNumber: '•• 3612',
+    last4: '3612',
+    type: 'business',
+    isDeposit: true,
+    balanceCents: 225000,
+    subtitle: 'Available balance',
+  },
+  {
+    id: 'acc-visa',
+    name: 'NOVA Rewards Visa',
+    maskedNumber: '•• 9044',
+    last4: '9044',
+    type: 'credit',
+    isDeposit: false,
+    balanceCents: 124050,
+    creditLimitCents: 500000,
+    subtitle: 'Balance · $5,000 limit',
+  },
+];

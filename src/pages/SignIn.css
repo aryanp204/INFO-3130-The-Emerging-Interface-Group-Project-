@@ -1,0 +1,377 @@
+.signin-page {
+  min-height: 100vh;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+}
+
+.signin-mobile-header {
+  height: var(--mobile-header-height);
+  padding: 0 16px;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-surface);
+}
+
+.signin-mobile-brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  font-size: 1.125rem;
+}
+
+.signin-brand-bold {
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.signin-brand-muted {
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.signin-split {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 1024px) {
+  .signin-split {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    min-height: 100vh;
+  }
+}
+
+.signin-brand-panel {
+  background-color: var(--color-sidebar-bg);
+  color: #ffffff;
+  padding: 36px 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.signin-brand-logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 1.375rem;
+}
+
+.signin-logo-bold {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.signin-logo-muted {
+  font-weight: 500;
+  color: #94A3B8;
+}
+
+.signin-logo-sub {
+  margin-top: 4px;
+  font-size: var(--text-xs);
+  color: #94A3B8;
+}
+
+.signin-hero-content {
+  max-width: 420px;
+}
+
+.signin-hero-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.signin-hero-desc {
+  margin-top: 14px;
+  font-size: var(--text-sm);
+  color: #CBD5E1;
+  line-height: 1.6;
+}
+
+.nova-debit-card {
+  margin: 26px 0;
+  padding: 22px 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+  color: #ffffff;
+  box-shadow: 0 18px 34px rgba(15, 23, 42, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 340px;
+}
+
+.nova-debit-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nova-debit-wordmark {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.nova-debit-contactless {
+  transform: rotate(90deg);
+  opacity: 0.85;
+}
+
+.nova-debit-number {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.nova-debit-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+.nova-debit-network {
+  font-size: 0.95rem;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.signin-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: var(--text-sm);
+  color: #CBD5E1;
+}
+
+.signin-highlights li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.signin-highlights svg {
+  color: #34D399;
+  flex-shrink: 0;
+}
+
+.signin-brand-footer {
+  font-size: var(--text-xs);
+  color: #94A3B8;
+}
+
+.signin-form-panel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px 36px;
+}
+
+@media (min-width: 768px) {
+  .signin-form-panel {
+    padding: 40px 32px;
+  }
+}
+
+.signin-form-container {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.signin-eyebrow {
+  margin-bottom: -8px;
+}
+
+.signin-heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.signin-subheading {
+  margin-top: -10px;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.signin-demo-hint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.signin-demo-creds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.signin-demo-creds code {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.signin-checkbox-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.signin-checkbox-row input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.signin-remember-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.signin-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  padding: 4px 2px;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.signin-text-link:hover {
+  text-decoration: underline;
+  color: var(--color-primary-hover);
+}
+
+.signin-security-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.signin-open-account-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.signin-a11y-card {
+  padding: 12px 14px;
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.signin-a11y-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 2px 0;
+}
+
+.signin-a11y-badge {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary-border);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.signin-a11y-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.signin-a11y-copy strong {
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+}
+
+.signin-a11y-copy span {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.signin-reset-display {
+  font-size: var(--text-xs);
+}
+
+.signin-edu-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  line-height: 1.45;
+}
+
+.signin-edu-disclaimer svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
